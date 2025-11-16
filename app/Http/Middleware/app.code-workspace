@@ -1,0 +1,827 @@
+{
+	"folders": [
+		{
+			"path": "../.."
+		},
+		{
+			"path": ".."
+		},
+		{
+			"path": "../Controllers"
+		},
+		{
+			"path": "../Controllers/Auth"
+		},
+		{
+			"path": "."
+		},
+		{
+			"path": "../Requests"
+		},
+		{
+			"path": "../Requests/Auth"
+		},
+		{
+			"path": "../../Models"
+		},
+		{
+			"path": "../../Providers"
+		},
+		{
+			"path": "../../View/Components"
+		},
+		{
+			"path": "../../../bootstrap"
+		},
+		{
+			"path": "../../../bootstrap/cache"
+		},
+		{
+			"path": "../../../config"
+		},
+		{
+			"path": "../../../database"
+		},
+		{
+			"path": "../../../database/factories"
+		},
+		{
+			"path": "../../../database/migrations"
+		},
+		{
+			"path": "../../../database/seeders"
+		},
+		{
+			"path": "../../../node_modules"
+		},
+		{
+			"path": "../../../node_modules/.bin"
+		},
+		{
+			"path": "../../../node_modules/.vite"
+		},
+		{
+			"path": "../../../node_modules/.vite-temp"
+		},
+		{
+			"path": "../../../node_modules/@alloc"
+		},
+		{
+			"path": "../../../node_modules/@esbuild"
+		},
+		{
+			"path": "../../../node_modules/@isaacs"
+		},
+		{
+			"path": "../../../node_modules/@jridgewell"
+		},
+		{
+			"path": "../../../node_modules/@nodelib"
+		},
+		{
+			"path": "../../../node_modules/@pkgjs"
+		},
+		{
+			"path": "../../../node_modules/@rollup"
+		},
+		{
+			"path": "../../../node_modules/@tailwindcss"
+		},
+		{
+			"path": "../../../node_modules/@types"
+		},
+		{
+			"path": "../../../node_modules/@vue"
+		},
+		{
+			"path": "../../../node_modules/alpinejs"
+		},
+		{
+			"path": "../../../node_modules/ansi-regex"
+		},
+		{
+			"path": "../../../node_modules/ansi-styles"
+		},
+		{
+			"path": "../../../node_modules/any-promise"
+		},
+		{
+			"path": "../../../node_modules/anymatch"
+		},
+		{
+			"path": "../../../node_modules/arg"
+		},
+		{
+			"path": "../../../node_modules/asynckit"
+		},
+		{
+			"path": "../../../node_modules/autoprefixer"
+		},
+		{
+			"path": "../../../node_modules/axios"
+		},
+		{
+			"path": "../../../node_modules/balanced-match"
+		},
+		{
+			"path": "../../../node_modules/baseline-browser-mapping"
+		},
+		{
+			"path": "../../../node_modules/binary-extensions"
+		},
+		{
+			"path": "../../../node_modules/brace-expansion"
+		},
+		{
+			"path": "../../../node_modules/braces"
+		},
+		{
+			"path": "../../../node_modules/browserslist"
+		},
+		{
+			"path": "../../../node_modules/call-bind-apply-helpers"
+		},
+		{
+			"path": "../../../node_modules/camelcase-css"
+		},
+		{
+			"path": "../../../node_modules/caniuse-lite"
+		},
+		{
+			"path": "../../../node_modules/chalk"
+		},
+		{
+			"path": "../../../node_modules/chokidar"
+		},
+		{
+			"path": "../../../node_modules/chownr"
+		},
+		{
+			"path": "../../../node_modules/cliui"
+		},
+		{
+			"path": "../../../node_modules/color-convert"
+		},
+		{
+			"path": "../../../node_modules/color-name"
+		},
+		{
+			"path": "../../../node_modules/combined-stream"
+		},
+		{
+			"path": "../../../node_modules/commander"
+		},
+		{
+			"path": "../../../node_modules/concurrently"
+		},
+		{
+			"path": "../../../node_modules/cross-spawn"
+		},
+		{
+			"path": "../../../node_modules/cssesc"
+		},
+		{
+			"path": "../../../node_modules/delayed-stream"
+		},
+		{
+			"path": "../../../node_modules/detect-libc"
+		},
+		{
+			"path": "../../../node_modules/didyoumean"
+		},
+		{
+			"path": "../../../node_modules/dlv"
+		},
+		{
+			"path": "../../../node_modules/dunder-proto"
+		},
+		{
+			"path": "../../../node_modules/eastasianwidth"
+		},
+		{
+			"path": "../../../node_modules/electron-to-chromium"
+		},
+		{
+			"path": "../../../node_modules/emoji-regex"
+		},
+		{
+			"path": "../../../node_modules/enhanced-resolve"
+		},
+		{
+			"path": "../../../node_modules/es-define-property"
+		},
+		{
+			"path": "../../../node_modules/es-errors"
+		},
+		{
+			"path": "../../../node_modules/es-object-atoms"
+		},
+		{
+			"path": "../../../node_modules/es-set-tostringtag"
+		},
+		{
+			"path": "../../../node_modules/esbuild"
+		},
+		{
+			"path": "../../../node_modules/escalade"
+		},
+		{
+			"path": "../../../node_modules/fast-glob"
+		},
+		{
+			"path": "../../../node_modules/fastq"
+		},
+		{
+			"path": "../../../node_modules/fill-range"
+		},
+		{
+			"path": "../../../node_modules/follow-redirects"
+		},
+		{
+			"path": "../../../node_modules/foreground-child"
+		},
+		{
+			"path": "../../../node_modules/form-data"
+		},
+		{
+			"path": "../../../node_modules/fraction.js"
+		},
+		{
+			"path": "../../../node_modules/function-bind"
+		},
+		{
+			"path": "../../../node_modules/get-caller-file"
+		},
+		{
+			"path": "../../../node_modules/get-intrinsic"
+		},
+		{
+			"path": "../../../node_modules/get-proto"
+		},
+		{
+			"path": "../../../node_modules/glob"
+		},
+		{
+			"path": "../../../node_modules/glob-parent"
+		},
+		{
+			"path": "../../../node_modules/gopd"
+		},
+		{
+			"path": "../../../node_modules/graceful-fs"
+		},
+		{
+			"path": "../../../node_modules/has-flag"
+		},
+		{
+			"path": "../../../node_modules/has-symbols"
+		},
+		{
+			"path": "../../../node_modules/has-tostringtag"
+		},
+		{
+			"path": "../../../node_modules/hasown"
+		},
+		{
+			"path": "../../../node_modules/is-binary-path"
+		},
+		{
+			"path": "../../../node_modules/is-core-module"
+		},
+		{
+			"path": "../../../node_modules/is-extglob"
+		},
+		{
+			"path": "../../../node_modules/is-fullwidth-code-point"
+		},
+		{
+			"path": "../../../node_modules/is-glob"
+		},
+		{
+			"path": "../../../node_modules/is-number"
+		},
+		{
+			"path": "../../../node_modules/isexe"
+		},
+		{
+			"path": "../../../node_modules/jackspeak"
+		},
+		{
+			"path": "../../../node_modules/jiti"
+		},
+		{
+			"path": "../../../node_modules/laravel-vite-plugin"
+		},
+		{
+			"path": "../../../node_modules/lightningcss"
+		},
+		{
+			"path": "../../../node_modules/lightningcss-win32-x64-msvc"
+		},
+		{
+			"path": "../../../node_modules/lilconfig"
+		},
+		{
+			"path": "../../../node_modules/lines-and-columns"
+		},
+		{
+			"path": "../../../node_modules/lru-cache"
+		},
+		{
+			"path": "../../../node_modules/magic-string"
+		},
+		{
+			"path": "../../../node_modules/math-intrinsics"
+		},
+		{
+			"path": "../../../node_modules/merge2"
+		},
+		{
+			"path": "../../../node_modules/micromatch"
+		},
+		{
+			"path": "../../../node_modules/mime-db"
+		},
+		{
+			"path": "../../../node_modules/mime-types"
+		},
+		{
+			"path": "../../../node_modules/mini-svg-data-uri"
+		},
+		{
+			"path": "../../../node_modules/minimatch"
+		},
+		{
+			"path": "../../../node_modules/minipass"
+		},
+		{
+			"path": "../../../node_modules/minizlib"
+		},
+		{
+			"path": "../../../node_modules/mz"
+		},
+		{
+			"path": "../../../node_modules/nanoid"
+		},
+		{
+			"path": "../../../node_modules/node-releases"
+		},
+		{
+			"path": "../../../node_modules/normalize-path"
+		},
+		{
+			"path": "../../../node_modules/normalize-range"
+		},
+		{
+			"path": "../../../node_modules/object-assign"
+		},
+		{
+			"path": "../../../node_modules/object-hash"
+		},
+		{
+			"path": "../../../node_modules/package-json-from-dist"
+		},
+		{
+			"path": "../../../node_modules/path-key"
+		},
+		{
+			"path": "../../../node_modules/path-parse"
+		},
+		{
+			"path": "../../../node_modules/path-scurry"
+		},
+		{
+			"path": "../../../node_modules/picocolors"
+		},
+		{
+			"path": "../../../node_modules/picomatch"
+		},
+		{
+			"path": "../../../node_modules/pify"
+		},
+		{
+			"path": "../../../node_modules/pirates"
+		},
+		{
+			"path": "../../../node_modules/postcss"
+		},
+		{
+			"path": "../../../node_modules/postcss-import"
+		},
+		{
+			"path": "../../../node_modules/postcss-js"
+		},
+		{
+			"path": "../../../node_modules/postcss-load-config"
+		},
+		{
+			"path": "../../../node_modules/postcss-nested"
+		},
+		{
+			"path": "../../../node_modules/postcss-selector-parser"
+		},
+		{
+			"path": "../../../node_modules/postcss-value-parser"
+		},
+		{
+			"path": "../../../node_modules/proxy-from-env"
+		},
+		{
+			"path": "../../../node_modules/queue-microtask"
+		},
+		{
+			"path": "../../../node_modules/read-cache"
+		},
+		{
+			"path": "../../../node_modules/readdirp"
+		},
+		{
+			"path": "../../../node_modules/require-directory"
+		},
+		{
+			"path": "../../../node_modules/resolve"
+		},
+		{
+			"path": "../../../node_modules/reusify"
+		},
+		{
+			"path": "../../../node_modules/rollup"
+		},
+		{
+			"path": "../../../node_modules/run-parallel"
+		},
+		{
+			"path": "../../../node_modules/rxjs"
+		},
+		{
+			"path": "../../../node_modules/shebang-command"
+		},
+		{
+			"path": "../../../node_modules/shebang-regex"
+		},
+		{
+			"path": "../../../node_modules/shell-quote"
+		},
+		{
+			"path": "../../../node_modules/signal-exit"
+		},
+		{
+			"path": "../../../node_modules/source-map-js"
+		},
+		{
+			"path": "../../../node_modules/string-width"
+		},
+		{
+			"path": "../../../node_modules/string-width-cjs"
+		},
+		{
+			"path": "../../../node_modules/strip-ansi"
+		},
+		{
+			"path": "../../../node_modules/strip-ansi-cjs"
+		},
+		{
+			"path": "../../../node_modules/sucrase"
+		},
+		{
+			"path": "../../../node_modules/supports-color"
+		},
+		{
+			"path": "../../../node_modules/supports-preserve-symlinks-flag"
+		},
+		{
+			"path": "../../../node_modules/tailwindcss"
+		},
+		{
+			"path": "../../../node_modules/tapable"
+		},
+		{
+			"path": "../../../node_modules/tar"
+		},
+		{
+			"path": "../../../node_modules/thenify"
+		},
+		{
+			"path": "../../../node_modules/thenify-all"
+		},
+		{
+			"path": "../../../node_modules/tinyglobby"
+		},
+		{
+			"path": "../../../node_modules/to-regex-range"
+		},
+		{
+			"path": "../../../node_modules/tree-kill"
+		},
+		{
+			"path": "../../../node_modules/ts-interface-checker"
+		},
+		{
+			"path": "../../../node_modules/tslib"
+		},
+		{
+			"path": "../../../node_modules/update-browserslist-db"
+		},
+		{
+			"path": "../../../node_modules/util-deprecate"
+		},
+		{
+			"path": "../../../node_modules/vite"
+		},
+		{
+			"path": "../../../node_modules/vite-plugin-full-reload"
+		},
+		{
+			"path": "../../../node_modules/which"
+		},
+		{
+			"path": "../../../node_modules/wrap-ansi"
+		},
+		{
+			"path": "../../../node_modules/wrap-ansi-cjs"
+		},
+		{
+			"path": "../../../node_modules/y18n"
+		},
+		{
+			"path": "../../../node_modules/yallist"
+		},
+		{
+			"path": "../../../node_modules/yargs"
+		},
+		{
+			"path": "../../../node_modules/yargs-parser"
+		},
+		{
+			"path": "../../../public"
+		},
+		{
+			"path": "../../../public/build"
+		},
+		{
+			"path": "../../../public/build/assets"
+		},
+		{
+			"path": "../../../public/images"
+		},
+		{
+			"path": "../../../public/storage"
+		},
+		{
+			"path": "../../../resources"
+		},
+		{
+			"path": "../../../resources/css"
+		},
+		{
+			"path": "../../../resources/js"
+		},
+		{
+			"path": "../../../resources/views"
+		},
+		{
+			"path": "../../../resources/views/admin"
+		},
+		{
+			"path": "../../../resources/views/admin/addresses"
+		},
+		{
+			"path": "../../../resources/views/admin/berita"
+		},
+		{
+			"path": "../../../resources/views/admin/categories"
+		},
+		{
+			"path": "../../../resources/views/admin/contacts"
+		},
+		{
+			"path": "../../../resources/views/admin/departments"
+		},
+		{
+			"path": "../../../resources/views/admin/extracurriculars"
+		},
+		{
+			"path": "../../../resources/views/admin/informasi"
+		},
+		{
+			"path": "../../../resources/views/admin/photos"
+		},
+		{
+			"path": "../../../resources/views/admin/school_profiles"
+		},
+		{
+			"path": "../../../resources/views/admin/users"
+		},
+		{
+			"path": "../../../resources/views/auth"
+		},
+		{
+			"path": "../../../resources/views/components"
+		},
+		{
+			"path": "../../../resources/views/departments"
+		},
+		{
+			"path": "../../../resources/views/galeri"
+		},
+		{
+			"path": "../../../resources/views/home"
+		},
+		{
+			"path": "../../../resources/views/informasi"
+		},
+		{
+			"path": "../../../resources/views/jurusan"
+		},
+		{
+			"path": "../../../resources/views/layouts"
+		},
+		{
+			"path": "../../../resources/views/livewire"
+		},
+		{
+			"path": "../../../resources/views/profile"
+		},
+		{
+			"path": "../../../resources/views/profile/partials"
+		},
+		{
+			"path": "../../../routes"
+		},
+		{
+			"path": "../../../storage"
+		},
+		{
+			"path": "../../../storage/app"
+		},
+		{
+			"path": "../../../storage/app/private"
+		},
+		{
+			"path": "../../../storage/app/public"
+		},
+		{
+			"path": "../../../storage/app/public/galeri"
+		},
+		{
+			"path": "../../../storage/app/public/reports"
+		},
+		{
+			"path": "../../../storage/framework"
+		},
+		{
+			"path": "../../../storage/framework/cache"
+		},
+		{
+			"path": "../../../storage/framework/cache/data"
+		},
+		{
+			"path": "../../../storage/framework/sessions"
+		},
+		{
+			"path": "../../../storage/framework/testing"
+		},
+		{
+			"path": "../../../storage/framework/views"
+		},
+		{
+			"path": "../../../storage/logs"
+		},
+		{
+			"path": "../../../tests"
+		},
+		{
+			"path": "../../../tests/Feature"
+		},
+		{
+			"path": "../../../tests/Feature/Auth"
+		},
+		{
+			"path": "../../../tests/Unit"
+		},
+		{
+			"path": "../../../tools"
+		},
+		{
+			"path": "../../../vendor"
+		},
+		{
+			"path": "../../../vendor/bin"
+		},
+		{
+			"path": "../../../vendor/brick"
+		},
+		{
+			"path": "../../../vendor/carbonphp"
+		},
+		{
+			"path": "../../../vendor/composer"
+		},
+		{
+			"path": "../../../vendor/dflydev"
+		},
+		{
+			"path": "../../../vendor/doctrine"
+		},
+		{
+			"path": "../../../vendor/dragonmantank"
+		},
+		{
+			"path": "../../../vendor/egulias"
+		},
+		{
+			"path": "../../../vendor/fakerphp"
+		},
+		{
+			"path": "../../../vendor/filp"
+		},
+		{
+			"path": "../../../vendor/fruitcake"
+		},
+		{
+			"path": "../../../vendor/graham-campbell"
+		},
+		{
+			"path": "../../../vendor/guzzlehttp"
+		},
+		{
+			"path": "../../../vendor/hamcrest"
+		},
+		{
+			"path": "../../../vendor/intervention"
+		},
+		{
+			"path": "../../../vendor/laravel"
+		},
+		{
+			"path": "../../../vendor/league"
+		},
+		{
+			"path": "../../../vendor/mockery"
+		},
+		{
+			"path": "../../../vendor/monolog"
+		},
+		{
+			"path": "../../../vendor/myclabs"
+		},
+		{
+			"path": "../../../vendor/nesbot"
+		},
+		{
+			"path": "../../../vendor/nette"
+		},
+		{
+			"path": "../../../vendor/nikic"
+		},
+		{
+			"path": "../../../vendor/nunomaduro"
+		},
+		{
+			"path": "../../../vendor/phar-io"
+		},
+		{
+			"path": "../../../vendor/phpoption"
+		},
+		{
+			"path": "../../../vendor/phpunit"
+		},
+		{
+			"path": "../../../vendor/psr"
+		},
+		{
+			"path": "../../../vendor/psy"
+		},
+		{
+			"path": "../../../vendor/ralouphie"
+		},
+		{
+			"path": "../../../vendor/ramsey"
+		},
+		{
+			"path": "../../../vendor/sebastian"
+		},
+		{
+			"path": "../../../vendor/staabm"
+		},
+		{
+			"path": "../../../vendor/symfony"
+		},
+		{
+			"path": "../../../vendor/theseer"
+		},
+		{
+			"path": "../../../vendor/tijsverkoyen"
+		},
+		{
+			"path": "../../../vendor/vlucas"
+		},
+		{
+			"path": "../../../vendor/voku"
+		},
+		{
+			"path": "../../../vendor/webmozart"
+		}
+	],
+	"settings": {}
+}
